@@ -26,11 +26,30 @@
       line-height: 1.1;
       text-align: center;
     }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 2rem;
+      padding: 0 1rem;
+    }
+    a {
+      padding: 0.5rem 0;
+      color: inherit;
+      font-size: 1.125rem;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.3em;
+    }
+    a:hover { text-decoration-thickness: 2px; }
   </style>
 </head>
 <body>
   <main>
     <h1>OKT Systems</h1>
+    <nav aria-label="Our sites">
+      <a href="https://merrymomentscards.app">merrymomentscards.app</a>
+      <a href="https://virtus-systems.com">virtus-systems.com</a>
+    </nav>
   </main>
 </body>
 </html>
